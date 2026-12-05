@@ -1,0 +1,205 @@
+@use "../helpers/variables" as *;
+@use "../helpers/icon" as *;
+
+// Header
+header {
+  width: 100%;
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+}
+.header-nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 8px 36px;
+  background-color: #00000090;
+  border-radius: 20px;
+  backdrop-filter: blur(8px);
+  transition: background-color 0.3s ease;
+  @media (min-width: $media-min-pad) {
+    &:hover {
+      background-color: #000000b3;
+    }
+  }
+  }
+.header-logo {
+  width: 180px;
+  height: 60px;
+  display: block;
+  position: relative;
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+.header-links {
+  display: flex;
+  gap: 32px;
+}
+.header-link {
+  font-size: 1.125rem;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+
+// Header Text Fade-in/out animation
+.header-link:hover span {
+  animation: textFadeInOut 0.9s ease-in infinite normal both;
+}
+
+.header-link:hover span:nth-child(3n + 1) {
+  animation-delay: 0;
+}
+
+.header-link:hover span:nth-child(3n + 2) {
+  animation-delay: 0.3s;
+}
+
+.header-link:hover span:nth-child(3n) {
+  animation-delay: 0.6s;
+}
+
+@keyframes textFadeInOut {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+// Header Mobile
+@media (max-width: $media-max-pad) {
+  // 選單展開時鎖住背景捲動
+  html:has(header.actived) {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  header {
+    top: 0;
+    // 展開用的全螢幕背景（預設從上方收起）
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100vh;
+      height: 100dvh; // 避免手機瀏覽器網址列造成高度誤差
+      background-color: #000000e6;
+      backdrop-filter: blur(8px);
+      clip-path: inset(0 0 100% 0); // 下方裁切 100% = 完全收起
+      transition: clip-path 0.5s cubic-bezier(0.77, 0, 0.175, 1);
+      z-index: -1; // 在 logo、漢堡按鈕後方
+      pointer-events: none;
+    }
+  }
+  .header-container {
+    width: 100%;
+  }
+  .header-nav {
+    padding: 12px 0;
+    background-color: transparent;
+    backdrop-filter: unset;
+  }
+  .mobile-header-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .mobile-burger-btn {
+    width: 52px;
+    height: 52px;
+    background-color: #00000090;
+    border-radius: 4px;
+    backdrop-filter: blur(8px);
+    position: relative;
+    cursor: pointer;
+  }
+  .burger-stroke {
+    width: 24px;
+    height: 1px;
+    background-color: #fff;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    transform-origin: center;
+    transition: all 0.3s ease;
+    &:nth-child(1) {
+      top: 16px;
+    }
+    &:nth-child(2) {
+      top: 50%;
+      transform: translate(-50%, -50%);
+    }
+    &:nth-child(3) {
+      bottom: 16px;
+    }
+  }
+  .header-links {
+    width: 100%;
+    height: calc(100vh - 84px);
+    height: calc(100dvh - 84px);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    position: absolute;
+    left: 0;
+    top: 84px;
+    box-sizing: border-box;
+    padding: 36px 5vw;
+    visibility: hidden;
+    pointer-events: none;
+    transition: visibility 0s linear 0.5s; // 收起時等動畫結束再隱藏
+  }
+  .header-link {
+    padding: 14px 0;
+  }
+
+  // Nav actived
+  header.actived {
+    &::before {
+      clip-path: inset(0 0 0 0); // 完全展開
+    }
+    .burger-stroke {
+      top: 50%;
+      left: 50%;
+      &:nth-child(1) {
+        transform: translate(-50%, -50%) rotate(-45deg) ;
+      }
+      &:nth-child(2) {
+        top: 50%;
+        transform: translate(-50%, -50%) scale(0);
+      }
+      &:nth-child(3) {
+        transform: translate(-50%, -50%) rotate(45deg) ;
+      }
+    }
+    .header-links {
+      visibility: visible;
+      pointer-events: auto;
+      transition-delay: 0s;
+    }
+    .header-link {
+      opacity: 1;
+      transform: translateY(0);
+
+      // 背景展開後，連結依序淡入
+      @for $i from 1 through 3 {
+        &:nth-child(#{$i}) {
+          transition-delay: 0.2s + ($i * 0.08s);
+        }
+      }
+    }
+  }
+}

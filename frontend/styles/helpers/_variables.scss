@@ -1,0 +1,45 @@
+// Desktop Large
+$media-max-web: 1536px;
+$media-min-web: $media-max-web + 1;
+
+// Desktop Size
+$media-max-desktop-lg: 1280px;
+$media-min-desktop-lg: $media-max-desktop-lg + 1;
+
+// Laptop Size
+$media-max-laptop: 1024px;
+$media-min-laptop: $media-max-laptop + 1;
+
+// Pad Size
+$media-max-pad: 768px;
+$media-min-pad: $media-max-pad + 1;
+
+// Phone Large
+$media-max-phone-lg: 412px;
+$media-min-phone-lg: $media-max-phone-lg + 1;
+
+// Phone Medium
+$media-max-phone-md: 390px;
+$media-min-phone-md: $media-max-phone-md + 1;
+
+// Phone Small
+$media-max-phone-sm: 375px;
+$media-min-phone-sm: $media-max-phone-sm + 1;
+
+// Colors
+$color-primary: #FC5745;
+$color-second: #00778A;
+$color-line: #414141;
+
+// Text Colors
+$color-content: #CDCDCD;
+$color-note: #BCBCBC;
+
+// Background & Lines
+$primary-bg: #171615;
+$second-bg: #121111;
+
+// Linear
+
+// Content Safe Height
+$content-safe-height: calc(100vh - 336px);

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Review Title 1",
+    "comment": "Spider-Man: Brand New Day feels like a fresh start without losing the heart of Peter Parker. The action is energetic, the emotional stakes feel personal, and Peter’s struggle between responsibility and living his own life remains compelling. The movie also gives its characters enough quieter moments between the larger action sequences, allowing the story to breathe. It may not reinvent Spider-Man, but it delivers a confident, heartfelt, and exciting new chapter that feels both familiar and refreshingly different.",
+    "published_date": "2026-11-01",
+    "movie_id_fk": 5,
+    "movie_title": "Spider-Man: Brand New Day",
+    "images": {
+      "posterPath": "/images/poster/movie-poster-21.jpg",
+      "backdropPath": "/images/poster/movie-backdrop-poster-21.jpg"
+    },
+    "user_id_fk": 1,
+    "user_name": "user123",
+    "user_movie_rate": 4.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 2,
+    "title": "A breathtaking cinematic journey",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-10-24",
+    "movie_id_fk": 1,
+    "movie_title": "The Odyssey",
+    "images": {
+      "posterPath": "/images/poster/movie-poster-17.jpg",
+      "backdropPath": "/images/poster/movie-backdrop-poster-17.jpg"
+    },
+    "user_id_fk": 2,
+    "user_name": "user456",
+    "user_movie_rate": 4.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Review Title 3",
+    "comment": "Brand New Day delivers exciting action and plenty of classic Spider-Man charm, but the story sometimes tries to do too much at once. Peter’s personal struggles are the strongest part, while some supporting characters feel underdeveloped. Still, it’s an enjoyable and entertaining superhero adventure.",
+    "published_date": "2026-08-31",
+    "movie_id_fk": 5,
+    "movie_title": "Spider-Man: Brand New Day",
+    "images": {
+      "posterPath": "/images/poster/movie-poster-21.jpg",
+      "backdropPath": "/images/poster/movie-backdrop-poster-21.jpg"
+    },
+    "user_id_fk": 2,
+    "user_name": "user456",
+    "user_movie_rate": 3.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Review Title 4",
+    "comment": "A visually impressive Spider-Man adventure that swings hard but never quite sticks the landing.",
+    "published_date": "2026-08-18",
+    "movie_id_fk": 5,
+    "movie_title": "Spider-Man: Brand New Day",
+    "images": {
+      "posterPath": "/images/poster/movie-poster-21.jpg",
+      "backdropPath": "/images/poster/movie-backdrop-poster-21.jpg"
+    },
+    "user_id_fk": 3,
+    "user_name": "Robotdog",
+    "user_movie_rate": 2.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Review Title 5",
+    "comment": "Toy Story 5 proves that there are still stories worth telling in this world. It may not have the same surprise as the original trilogy, but the characters remain incredibly charming, and the emotional moments land surprisingly well. The animation is beautiful, the humor works for both kids and adults, and the movie understands that growing up sometimes means letting go. A warm and nostalgic return that feels more meaningful than expected.",
+    "published_date": "2026-08-08",
+    "movie_id_fk": 3,
+    "movie_title": "Toy Story 5",
+    "images": {
+      "posterPath": "/images/poster/movie-poster-19.jpg",
+      "backdropPath": "/images/poster/movie-backdrop-poster-19.jpg"
+    },
+    "user_id_fk": 3,
+    "user_name": "Robotdog",
+    "user_movie_rate": 4.0,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  }
+]

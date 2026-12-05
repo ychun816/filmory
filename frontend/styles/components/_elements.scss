@@ -1,0 +1,57 @@
+@use "../helpers/variables" as *;
+@use "../helpers/icon" as *;
+
+body {
+  color: #ffffff;
+  background-color: $primary-bg;
+}
+
+.container {
+  width: 1200px;
+  max-width: 100%;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  @media (max-width: $media-max-desktop-lg) {
+    padding: 0 5vw;
+  }
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-el-messiri), Georgia, "Times New Roman";
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 2.25rem;
+  @media (max-width: $media-max-pad) {
+    font-size: 2rem;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.like-rate {
+  line-height: 1.2;
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  font-family: var(--font-elms-sans), Verdana, Arial;
+  &::before {
+    content: '';
+    display: inline-block;
+    width: 1.25rem;
+    height: 1.25rem;
+    @include icon($icon: 'heart', $color: 'FC5745');
+  }
+}
+.max-range {
+  font-size: 0.75rem;
+}
+
+.stroke-white {
+  border: 1px solid #ffffff;
+}

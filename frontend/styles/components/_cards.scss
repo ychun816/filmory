@@ -1,0 +1,235 @@
+@use "../helpers/icon" as *;
+@use "../helpers/variables" as *;
+
+.movie-card {
+  border-radius: 10px;
+  aspect-ratio: 3/4;
+  overflow: hidden;
+  position: relative;
+  cursor: grab;
+  touch-action: none;
+  transition: all 0.2s ease;
+  .movie-img {
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: none;
+  }
+  .movie-info-group {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    max-height: 100%;
+    background-color: #FC574599;
+    box-sizing: border-box;
+    padding: 0.75rem;
+    backdrop-filter: blur(20px);
+    display: flex;
+    flex-direction: column;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: none;
+    &.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+    &::before, &::after {
+      content: '';
+      display: block;
+      width: 100%;
+      height: 40px;
+      background-image: url("/images/background/card-deco.svg");
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      min-height: 40px;
+    }
+    &::after {
+      transform: scaleY(-1);
+    }
+    .data-wrap {
+      border-left: 1px solid #ffffff;
+      border-right: 1px solid #ffffff;
+      box-sizing: border-box;
+      padding: 1.25rem 0.75rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      overflow-y: auto;
+    }
+  }
+  .movie-title {
+    font-size: 2.25rem;
+    line-height: 1.1;
+    padding-bottom: 0.56em
+  }
+  .num-group-wrapper {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 0.75rem;
+  }
+  .num-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .like-rate {
+    margin-left: auto;
+    &::before {
+      @include icon($icon: 'heart', $color: 'ffffff');
+    }
+  }
+  .num-slot {
+    $slotLineHeight: 1.05;
+    font-size: 1rem;
+    line-height: $slotLineHeight;
+    &:not(:last-child) {
+      &::after {
+        content: '';
+        display: inline-block;
+        width: calc(1em * $slotLineHeight);
+        height: calc(1em * $slotLineHeight);
+        @include icon($icon: 'star', $color: 'ffffff');
+        vertical-align: middle;
+      }
+    }
+  }
+  .storyline {
+    font-size: 0.875rem;
+    font-weight: 300;
+    line-height: 1.2;
+    box-sizing: border-box;
+    overflow-y: hidden;
+    -webkit-line-clamp: 6;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    white-space: normal;
+  }
+}
+
+// Movie Genre Tag
+.movie-genre-tag {
+  font-size: 0.8125rem;
+  line-height: 1.05;
+  box-sizing: border-box;
+  padding: 0.4615em 0.615em;
+  border-radius: 1em;
+  border: 1px solid #ffffff;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+// Like & Pass Icon
+.decide-tools {
+  width: 100%;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 0 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+  .icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: var(--font-el-messiri), Georgia, "Times New Roman";
+    font-size: 1.25rem;
+    text-transform: capitalize;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    &::before {
+      content: '';
+      display: block;
+      width: 3rem;
+      height: 3rem;
+    }
+  }
+  .pass::before {
+    @include icon($icon: 'customUI_Pass', $color: 'ffffff');
+  }
+  .like::before {
+    @include icon($icon: 'customUI_Like', $color: 'ffffff');
+  }
+}
+
+// Card Dragging
+.movie-card {
+  &.drag-right {
+    box-shadow: 0 2px 16px scale-color($color-primary, $lightness: 20%);
+    .decide-tools {
+      background-image: linear-gradient(to right, #FC574500 0%, #FC574599 90%);
+    }
+    .like {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+  &.drag-left {
+    box-shadow: 0 2px 16px scale-color($color-second, $lightness: 20%);
+    .decide-tools {
+      background-image: linear-gradient(to left, #00778A00 0%, #00778A99 90%);
+    }
+    .pass {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+}
+
+// Movie Items
+.movie-imgbox {
+  width: 100%;
+  aspect-ratio: 3/4;
+  border-radius: 5px;
+  overflow: hidden;
+  position: relative;
+}
+.neon-glass-blur {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(to bottom, #FC574588 0%, #00778A88 100%);
+  backdrop-filter: blur(6px);
+  display: none;
+}
+.add-to-list-btn {
+  font-size: 0.875rem;
+  line-height: 1.1;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  gap: 2px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: inherit;
+  cursor: pointer;
+  &::before {
+    content: '';
+    display: inline-block;
+    width: 1.11em;
+    height: 1.11em;
+    @include icon($icon: 'customUI_Like', $color: 'ffffff');
+  }
+  &:hover {
+    background-color: $color-primary;
+  }
+}
+.movie-info {
+  box-sizing: border-box;
+  padding: 12px 12px 8px;
+}

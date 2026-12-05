@@ -112,7 +112,16 @@ Naming pattern: `type/scope-description` (`feat/`, `fix/`, `infra/`, `chore/`).
 ## Install Frontend Dependencies
 
 1. Switch path to `frontend` folder.
-2. Open terminal and run `npm install`.
+
+```bash
+cd frontend
+```
+
+2. Open terminal and run:
+
+```bash
+npm install
+```
 
 ## Run Project (temporary)
 

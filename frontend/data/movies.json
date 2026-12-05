@@ -1,0 +1,348 @@
+[
+  {
+    "id": 1,
+    "title": "The Odyssey",
+    "originalTitle": "The Odyssey",
+    "overview": "After the Trojan War, Odysseus faces a dangerous voyage back to Ithaca.",
+    "releaseDate": "2026-07-17",
+    "runtime": 172,
+    "originalLanguage": "en",
+
+    "genres": [
+      {
+        "id": 12,
+        "name": "Adventure"
+      },
+      {
+        "id": 18,
+        "name": "Drama"
+      },
+      {
+        "id": 28,
+        "name": "Action"
+      }
+    ],
+
+    "certifications": [
+      {
+        "country": "US",
+        "rating": "PG-13"
+      },
+      {
+        "country": "TW",
+        "rating": "12+"
+      },
+      {
+        "country": "FR",
+        "rating": "-12"
+      }
+    ],
+
+    "images": {
+      "posterPath": "/images/poster/movie-poster-17.jpg",
+      "backdropPath": "/example-backdrop.jpg"
+    },
+
+    "credits": {
+      "director": [
+        {
+          "id": 1,
+          "name": "Christopher Nolan",
+          "profilePath": "/example-director.jpg"
+        }
+      ],
+      "writers": [
+        {
+          "id": 1,
+          "name": "Christopher Nolan",
+          "job": "Screenplay"
+        }
+      ],
+      "cast": [
+        {
+          "id": 1,
+          "name": "Matt Damon",
+          "character": "Odysseus",
+          "profilePath": "/example-actor.jpg",
+          "order": 0
+        }
+      ]
+    },
+
+    "productionCountries": [
+      {
+        "isoCode": "US",
+        "name": "United States of America"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "The End of Oak Street",
+    "originalTitle": "The End of Oak Street",
+    "overview": "After a mysterious cosmic event transports an entire neighborhood to an unknown place, the Platt family must fight to survive in an unfamiliar and dangerous world.",
+    "releaseDate": "2026-08-12",
+    "runtime": 99,
+    "originalLanguage": "en",
+    "genres": [
+      { "id": 28, "name": "Action" },
+      { "id": 12, "name": "Adventure" },
+      { "id": 878, "name": "Science Fiction" }
+    ],
+    "certifications": [{ "country": "FR", "rating": "-12" }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-18.jpg",
+      "backdropPath": "/placeholder-oak-street-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 101, "name": "David Robert Mitchell", "profilePath": null }],
+      "writers": [{ "id": 101, "name": "David Robert Mitchell", "job": "Writer" }],
+      "cast": [
+        { "id": 102, "name": "Anne Hathaway", "character": "Denise Platt", "profilePath": null, "order": 0 },
+        { "id": 103, "name": "Ewan McGregor", "character": "Greg Platt", "profilePath": null, "order": 1 },
+        { "id": 104, "name": "Maisy Stella", "character": "Audrey Platt", "profilePath": null, "order": 2 },
+        { "id": 105, "name": "Christian Convery", "character": "Brian Platt", "profilePath": null, "order": 3 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "US", "name": "United States of America" }]
+  },
+  {
+    "id": 3,
+    "title": "Toy Story 5",
+    "originalTitle": "Toy Story 5",
+    "overview": "Woody, Buzz Lightyear, Jessie and the rest of the toys face a new challenge when they encounter a high-tech tablet device that changes the way their child plays.",
+    "releaseDate": "2026-06-17",
+    "runtime": 102,
+    "originalLanguage": "en",
+    "genres": [
+      { "id": 16, "name": "Animation" },
+      { "id": 12, "name": "Adventure" },
+      { "id": 35, "name": "Comedy" },
+      { "id": 10751, "name": "Family" }
+    ],
+    "certifications": [{ "country": "FR", "rating": "TP" }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-19.jpg",
+      "backdropPath": "/placeholder-toy-story-5-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 201, "name": "Andrew Stanton", "profilePath": null }],
+      "writers": [
+        { "id": 201, "name": "Andrew Stanton", "job": "Writer" },
+        { "id": 202, "name": "Kenna Harris", "job": "Writer" }
+      ],
+      "cast": [
+        { "id": 203, "name": "Tom Hanks", "character": "Woody", "profilePath": null, "order": 0 },
+        { "id": 204, "name": "Tim Allen", "character": "Buzz Lightyear", "profilePath": null, "order": 1 },
+        { "id": 205, "name": "Joan Cusack", "character": "Jessie", "profilePath": null, "order": 2 },
+        { "id": 206, "name": "Greta Lee", "character": "Lilypad", "profilePath": null, "order": 3 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "US", "name": "United States of America" }]
+  },
+  {
+    "id": 4,
+    "title": "Obsession",
+    "originalTitle": "Obsession",
+    "overview": "An introverted young man discovers a mysterious object that can grant wishes. When his longtime crush suddenly falls in love with him, his dream begins to turn into a terrifying nightmare.",
+    "releaseDate": "2026-05-13",
+    "runtime": 109,
+    "originalLanguage": "en",
+    "genres": [{ "id": 27, "name": "Horror" }],
+    "certifications": [{ "country": "FR", "rating": "-16" }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-20.jpg",
+      "backdropPath": "/placeholder-obsession-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 301, "name": "Curry Barker", "profilePath": null }],
+      "writers": [{ "id": 301, "name": "Curry Barker", "job": "Writer" }],
+      "cast": [
+        { "id": 302, "name": "Michael Johnston", "character": null, "profilePath": null, "order": 0 },
+        { "id": 303, "name": "Inde Navarrette", "character": null, "profilePath": null, "order": 1 },
+        { "id": 304, "name": "Cooper Tomlinson", "character": null, "profilePath": null, "order": 2 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "US", "name": "United States of America" }]
+  },
+  {
+    "id": 5,
+    "title": "Spider-Man: Brand New Day",
+    "originalTitle": "Spider-Man: Brand New Day",
+    "overview": "Four years after the events of No Way Home, Peter Parker lives alone and devotes himself entirely to protecting New York City. However, a strange physical transformation threatens to change his life forever.",
+    "releaseDate": "2026-07-29",
+    "runtime": null,
+    "originalLanguage": "en",
+    "genres": [
+      { "id": 28, "name": "Action" },
+      { "id": 12, "name": "Adventure" },
+      { "id": 878, "name": "Science Fiction" }
+    ],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-21.jpg",
+      "backdropPath": "/placeholder-spider-man-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 401, "name": "Destin Daniel Cretton", "profilePath": null }],
+      "writers": [
+        { "id": 402, "name": "Chris McKenna", "job": "Writer" },
+        { "id": 403, "name": "Erik Sommers", "job": "Writer" }
+      ],
+      "cast": [
+        { "id": 404, "name": "Tom Holland", "character": "Peter Parker / Spider-Man", "profilePath": null, "order": 0 },
+        { "id": 405, "name": "Zendaya", "character": "MJ", "profilePath": null, "order": 1 },
+        { "id": 406, "name": "Sadie Sink", "character": null, "profilePath": null, "order": 2 },
+        { "id": 407, "name": "Jacob Batalon", "character": "Ned Leeds", "profilePath": null, "order": 3 },
+        { "id": 408, "name": "Jon Bernthal", "character": "Frank Castle", "profilePath": null, "order": 4 },
+        { "id": 409, "name": "Mark Ruffalo", "character": "Bruce Banner", "profilePath": null, "order": 5 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "US", "name": "United States of America" }]
+  },
+  {
+    "id": 6,
+    "title": "Colony",
+    "originalTitle": "군체",
+    "overview": "A rapidly mutating virus breaks out during a biotechnology conference, trapping a group of survivors inside a sealed building. As the infected continue to evolve, the survivors must find a way to escape.",
+    "releaseDate": "2026-05-21",
+    "runtime": 122,
+    "originalLanguage": "ko",
+    "genres": [
+      { "id": 28, "name": "Action" },
+      { "id": 27, "name": "Horror" },
+      { "id": 878, "name": "Science Fiction" }
+    ],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-22.jpg",
+      "backdropPath": "/placeholder-colony-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 501, "name": "Yeon Sang-ho", "profilePath": null }],
+      "writers": [
+        { "id": 501, "name": "Yeon Sang-ho", "job": "Writer" },
+        { "id": 502, "name": "Choi Gyu-seok", "job": "Writer" }
+      ],
+      "cast": [
+        { "id": 503, "name": "Jun Ji-hyun", "character": "Kwon Se-jeong", "profilePath": null, "order": 0 },
+        { "id": 504, "name": "Koo Kyo-hwan", "character": null, "profilePath": null, "order": 1 },
+        { "id": 505, "name": "Ji Chang-wook", "character": null, "profilePath": null, "order": 2 },
+        { "id": 506, "name": "Shin Hyun-been", "character": null, "profilePath": null, "order": 3 },
+        { "id": 507, "name": "Kim Shin-rock", "character": null, "profilePath": null, "order": 4 },
+        { "id": 508, "name": "Go Soo", "character": null, "profilePath": null, "order": 5 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "KR", "name": "South Korea" }]
+  },
+  {
+    "id": 7,
+    "title": "Aftersun",
+    "originalTitle": "Aftersun",
+    "overview": "At a fading vacation resort, eleven-year-old Sophie cherishes the rare time she spends with her loving father, Calum. Years later, she reflects on the memories of their holiday and the distance between them.",
+    "releaseDate": "2022-10-21",
+    "runtime": 102,
+    "originalLanguage": "en",
+    "genres": [{ "id": 18, "name": "Drama" }],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-23.jpg",
+      "backdropPath": "/placeholder-aftersun-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 601, "name": "Charlotte Wells", "profilePath": null }],
+      "writers": [{ "id": 601, "name": "Charlotte Wells", "job": "Writer" }],
+      "cast": [
+        { "id": 602, "name": "Paul Mescal", "character": "Calum", "profilePath": null, "order": 0 },
+        { "id": 603, "name": "Frankie Corio", "character": "Sophie", "profilePath": null, "order": 1 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "GB", "name": "United Kingdom" }]
+  },
+  {
+    "id": 8,
+    "title": "Homebound",
+    "originalTitle": "Homebound",
+    "overview": "Two childhood friends from a small village pursue their dream of joining the police force, hoping to gain dignity and a better future. As their journey becomes increasingly difficult, their friendship is put to the test.",
+    "releaseDate": "2025-09-26",
+    "runtime": 122,
+    "originalLanguage": "hi",
+    "genres": [{ "id": 18, "name": "Drama" }],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-24.jpg",
+      "backdropPath": "/placeholder-homebound-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 701, "name": "Neeraj Ghaywan", "profilePath": null }],
+      "writers": [
+        { "id": 701, "name": "Neeraj Ghaywan", "job": "Writer" },
+        { "id": 702, "name": "Sumit Roy", "job": "Writer" }
+      ],
+      "cast": [
+        { "id": 703, "name": "Ishaan Khatter", "character": "Shoib", "profilePath": null, "order": 0 },
+        { "id": 704, "name": "Vishal Jethwa", "character": "Chandan", "profilePath": null, "order": 1 },
+        { "id": 705, "name": "Janhvi Kapoor", "character": "Sudha", "profilePath": null, "order": 2 }
+      ]
+    },
+    "productionCountries": [{ "isoCode": "IN", "name": "India" }]
+  },
+  {
+    "id": 9,
+    "title": "Chiikawa The Movie: The Secret of the Mermaid Island",
+    "originalTitle": "映画ちいかわ 人魚の島のひみつ",
+    "overview": "Chiikawa and friends embark on an unexpected adventure involving a mysterious island and its secrets.",
+    "releaseDate": "2026-07-31",
+    "runtime": null,
+    "originalLanguage": "ja",
+    "genres": [
+      { "id": 16, "name": "Animation" },
+      { "id": 12, "name": "Adventure" },
+      { "id": 10751, "name": "Family" }
+    ],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-25.jpg",
+      "backdropPath": "/placeholder-chiikawa-backdrop.jpg"
+    },
+    "credits": {
+      "director": [],
+      "writers": [],
+      "cast": []
+    },
+    "productionCountries": [{ "isoCode": "JP", "name": "Japan" }]
+  },
+  {
+    "id": 10,
+    "title": "Happy as Lazzaro",
+    "originalTitle": "Lazzaro felice",
+    "overview": "In an isolated Italian village, a kind-hearted young farmer named Lazzaro forms an unexpected friendship with the son of a wealthy landowner. His journey takes him between two very different worlds.",
+    "releaseDate": "2018-05-31",
+    "runtime": 125,
+    "originalLanguage": "it",
+    "genres": [
+      { "id": 18, "name": "Drama" },
+      { "id": 14, "name": "Fantasy" }
+    ],
+    "certifications": [{ "country": "FR", "rating": null }],
+    "images": {
+      "posterPath": "/images/poster/movie-poster-26.jpg",
+      "backdropPath": "/placeholder-happy-as-lazzaro-backdrop.jpg"
+    },
+    "credits": {
+      "director": [{ "id": 901, "name": "Alice Rohrwacher", "profilePath": null }],
+      "writers": [{ "id": 901, "name": "Alice Rohrwacher", "job": "Writer" }],
+      "cast": [
+        { "id": 902, "name": "Adriano Tardiolo", "character": "Lazzaro", "profilePath": null, "order": 0 },
+        { "id": 903, "name": "Luca Chikovani", "character": "Tancredi", "profilePath": null, "order": 1 },
+        { "id": 904, "name": "Agnese Graziani", "character": "Antonia", "profilePath": null, "order": 2 }
+      ]
+    },
+    "productionCountries": [
+      { "isoCode": "IT", "name": "Italy" },
+      { "isoCode": "CH", "name": "Switzerland" },
+      { "isoCode": "FR", "name": "France" },
+      { "isoCode": "DE", "name": "Germany" }
+    ]
+  }
+]

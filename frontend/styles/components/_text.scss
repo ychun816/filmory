@@ -1,0 +1,73 @@
+@use "../helpers/variables" as *;
+
+// Text Color
+.t-primary {
+  color: $color-primary;
+}
+
+// Text Align
+.t-center {
+  text-align: center;
+}
+.t-blur {
+  filter: blur(10px);
+}
+
+// Text Transform
+.t-captial {
+  text-transform: capitalize;
+}
+.t-upper {
+  text-transform: uppercase;
+}
+
+
+// Shine Text
+.text-shine-group {
+  width: 100%;
+  position: relative;
+}
+.text-shine {
+  mix-blend-mode: plus-lighter;
+  &.stroke {
+    -webkit-text-stroke: 0.5px #ffffff;
+  }
+  &.shadow {
+    text-shadow: 0 0 10px #ff4b33;
+  }
+}
+.text-shine-group .clone {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  font-size: 48px;
+  text-align: center;
+  font-weight: 700;
+  opacity: 0.3;
+  display: block;
+}
+.shine-text-primary {
+  text-shadow: 0 0 10px $color-primary;
+}
+.shine-text-white {
+  text-shadow: 0 0 10px #ffffff;
+}
+
+// Title with a horzional line
+.title-divide-line-group {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 24px;
+  .title-target {
+    width: fit-content;
+    max-width: 100%;
+  }
+  &::after {
+    content: '';
+    display: block;
+    flex: 1;
+    border-bottom: 1px solid $color-line;
+  }
+}

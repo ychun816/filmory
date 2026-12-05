@@ -1,0 +1,21 @@
+@use "../helpers/variables" as *;
+.btn {
+  display: inline-block;
+  font-size: 1.125rem;
+  text-decoration: none;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  &.filled-primary {
+    background-color: $color-primary;
+    color: #ffffff;
+    &:hover {
+      background-color: #fff;
+      color: $color-primary;
+    }
+  }
+}
+.btn-shape-pill {
+  padding: 0.44em 0.89em;
+  border-radius: 1.11em;
+  display: inline-block;
+}

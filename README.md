@@ -128,3 +128,45 @@ npm install
 ```bash
 npm run dev
 ```
+
+## TMDB Environment Variables
+
+Filmory uses the [TMDB API](https://www.themoviedb.org/) to retrieve movie information. Each contributor must obtain their own TMDB API Key before running the frontend locally.
+
+### Step 1. Apply for a TMDB API Key
+
+1. Create an account on TMDB.
+2. Go to your TMDB account settings.
+3. Navigate to API settings.
+4. Apply for an API key (personal use) and follow TMDB's instructions.
+
+### Step 2. Create the `.env.local File`
+
+1. Create a file named .env.local in the frontend directory.
+2. The file should be located at:
+
+```
+filmory/
+└── frontend/
+    ├── .env.local  ← Create this file here
+    ├── app/
+    ├── components/
+    └── ...
+```
+
+### Step 3. Add Your TMDB API Key
+
+1. Open `.env.local` and add the following:
+2. `TMDB_API_KEY=your_tmdb_api_key` (Replace `your_tmdb_api_key` with your own TMDB API Key.)
+
+### Step 4. Restart the Development Server
+
+If the development server is already running, stop it and restart it:
+`npm run dev`
+
+### ⚠️Important:
+
+> _Do not_ include quotation marks around your API Key.
+> _Do not_ add the `NEXT_PUBLIC_ prefix`. The API Key is used on the server side and should not be exposed to the browser.
+> _Never commit or share_ your `.env.local file.` It contains your private API Key.
+> Make sure `.env.local` is listed in `.gitignore.`

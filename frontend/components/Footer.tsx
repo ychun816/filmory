@@ -27,6 +27,7 @@ export default function Footer() {
                 src="/images/logo/filmory-footer-logo.png"
                 alt="FILMORY Logo: Every collection tells a story."
                 fill
+                sizes="(max-width: 768px) 180px, 16.7vw"
               />
             </div>
             <div className="footer-right-block">

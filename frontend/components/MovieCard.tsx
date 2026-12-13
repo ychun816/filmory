@@ -135,7 +135,14 @@ export default function MovieCard({
         transform: cardTransform,
         zIndex: zIndex,
       }}>
-      <Image src={posterPath} alt={title} fill draggable={false} className="movie-img" />
+      <Image
+        src={posterPath}
+        alt={title}
+        fill
+        draggable={false}
+        className="movie-img"
+        sizes="(max-width: 412px) 240px, (max-width: 768px) 260px, (max-width: 1024px) 280px, 310px"
+      />
       <div className={`movie-info-group font-elms-sans ${isFlipped && isTopCard ? "" : "is-hidden"}`}>
         <div className="data-wrap">
           <div className="movie-title font-messiri bold">{title}</div>

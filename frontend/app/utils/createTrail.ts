@@ -154,8 +154,8 @@ export class Trail {
 
   dispose(): void {
     this.mesh.geometry.dispose();
-    this.mesh.material.dispose();
     this.mesh.material.alphaMap?.dispose();
+    this.mesh.material.dispose();
   }
 }
 

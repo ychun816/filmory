@@ -12,7 +12,9 @@
 @use "./components/header";
 @use "./components/footer";
 @use "./components/cards";
+@use "./components/form";
 
 
 // pages
 @use "./pages/homepage";
+@use "./pages/movies";

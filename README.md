@@ -109,7 +109,19 @@ Naming pattern: `type/scope-description` (`feat/`, `fix/`, `infra/`, `chore/`).
 
 ---
 
-## Install Frontend Dependencies
+## Development Setup
+
+### 1. Sync with Upstream
+
+Before installing dependencies, make sure your local repository is up to date with the upstream repository.
+
+```bash
+git pull upstream master --rebase
+```
+
+### 2. Install Dependencies
+
+#### Frontend
 
 1. Switch path to `frontend` folder.
 
@@ -123,7 +135,7 @@ cd frontend
 npm install
 ```
 
-## Run Project (temporary)
+3. Start Development Server
 
 ```bash
 npm run dev

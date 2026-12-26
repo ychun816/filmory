@@ -21,4 +21,7 @@
   @if $icon == 'arrow-round-filled' {
     background-image: url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_486_2502)'%3E%3Cpath d='M10 0C15.5228 0 20 4.47715 20 10C20 15.5228 15.5228 20 10 20C4.47715 20 0 15.5228 0 10C0 4.47715 4.47715 0 10 0ZM11.6152 5.6582C11.4265 5.45688 11.1097 5.44628 10.9082 5.63477C10.7069 5.82353 10.6962 6.14033 10.8848 6.3418L13.8457 9.5H5C4.72386 9.5 4.5 9.72386 4.5 10C4.5 10.2761 4.72386 10.5 5 10.5H13.8457L10.8848 13.6582C10.6962 13.8597 10.7069 14.1765 10.9082 14.3652C11.1097 14.5537 11.4265 14.5431 11.6152 14.3418L15.3652 10.3418C15.5227 10.1734 15.5422 9.92302 15.4238 9.73438L15.3652 9.6582L11.6152 5.6582Z' fill-rule='evenodd' clip-rule='evenodd' fill='%23#{$color}'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_486_2502'%3E%3Crect width='20' height='20' fill='%23#{$color}'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A");
   }
+  @if $icon == 'arch-arrow-down' {
+    background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M19 9.25565L12 15.5L5 9.25565L5.62152 8.5L12 14.1897L18.3785 8.5L19 9.25565Z' fill='%23#{$color}'/%3E%3C/svg%3E%0A");
+  }
 }

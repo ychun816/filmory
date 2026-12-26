@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Review Title 1",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-11-01",
+    "user_id_fk": 1,
+    "user_name": "user123",
+    "user_movie_rate": 5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Review Title 2",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-11-01",
+    "user_id_fk": 1,
+    "user_name": "user123",
+    "user_movie_rate": 5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Review Title 3",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-11-01",
+    "user_id_fk": 1,
+    "user_name": "user123",
+    "user_movie_rate": 5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Review Title 4",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-11-01",
+    "user_id_fk": 3,
+    "user_name": "user456",
+    "user_movie_rate": 4.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Review Title 5",
+    "comment": "A breathtaking cinematic journey that turns an ancient epic into something grand, mysterious, and deeply human. The scale is enormous, but its strongest moments come from the quieter struggles of its characters.",
+    "published_date": "2026-11-01",
+    "user_id_fk": 1,
+    "user_name": "user123",
+    "user_movie_rate": 4.5,
+    "user_avatar_path": "/images/default-avatar-img.jpg"
+  }
+]

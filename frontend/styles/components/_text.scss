@@ -10,7 +10,7 @@
   text-align: center;
 }
 .t-blur {
-  filter: blur(10px);
+  filter: blur(0.25em);
 }
 
 // Text Transform
@@ -41,9 +41,6 @@
   left: 50%;
   top: 0;
   transform: translate(-50%, -50%);
-  font-size: 48px;
-  text-align: center;
-  font-weight: 700;
   opacity: 0.3;
   display: block;
 }

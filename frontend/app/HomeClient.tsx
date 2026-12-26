@@ -999,7 +999,7 @@ export default function Home({ weeklyMovies }: HomeClientProps) {
           onReachEnd={() => setIsBeginning(false)}>
           {weeklyMovies.map((movie) => (
             <SwiperSlide key={movie.id}>
-              <div className="movie-item font-elms-sans">
+              <Link className="movie-item font-elms-sans" href={`/movies/${movie.id}`}>
                 <div className="movie-imgbox">
                   <Image
                     src={movie.posterUrl || "/images/default-image.jpg"}
@@ -1024,7 +1024,7 @@ export default function Home({ weeklyMovies }: HomeClientProps) {
                   </div>
                   <h3 className="font-elms-sans">{movie.title}</h3>
                 </div>
-              </div>
+              </Link>
             </SwiperSlide>
           ))}
         </Swiper>

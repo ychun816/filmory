@@ -48,6 +48,18 @@ button {
   }
 }
 
+input[type=text] {
+  background-color: #2A2927;
+  border-radius: 4px;
+  border: 1px solid $color-line;
+  min-width: 200px;
+  font-size: 1rem;
+  line-height: 1.2;
+  color: #ffffff;
+  box-sizing: border-box;
+  padding:  0.5rem 0.875rem;
+}
+
 .like-rate {
   line-height: 1.2;
   display: flex;
@@ -68,4 +80,10 @@ button {
 
 .stroke-white {
   border: 1px solid #ffffff;
+}
+
+.null-note {
+  font-size: 1rem;
+  color: $color-note;
+  font-family: var(--font-elms-sans), Verdana, Arial;
 }

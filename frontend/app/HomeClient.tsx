@@ -1022,7 +1022,7 @@ export default function Home({ weeklyMovies }: HomeClientProps) {
                   <div className="like-rate">
                     <span className="average bold">4.7</span>/<span className="max-range">5</span>
                   </div>
-                  <h3 className="font-elms-sans">{movie.title}</h3>
+                  <h3 className="font-elms-sans movie-title">{movie.title}</h3>
                 </div>
               </Link>
             </SwiperSlide>

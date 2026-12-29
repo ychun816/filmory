@@ -24,4 +24,13 @@
   @if $icon == 'arch-arrow-down' {
     background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M19 9.25565L12 15.5L5 9.25565L5.62152 8.5L12 14.1897L18.3785 8.5L19 9.25565Z' fill='%23#{$color}'/%3E%3C/svg%3E%0A");
   }
+  @if $icon == 'layout-list' {
+    background-image: url("data:image/svg+xml,%3Csvg width='36' height='36' viewBox='0 0 36 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M24.7317 26H6V24.3333H24.7317V26Z' fill='%23#{$color}'/%3E%3Cpath d='M30 26H28.2439V24.3333H30V26Z' fill='%23#{$color}'/%3E%3Cpath d='M24.7317 19.3333H6V17.6667H24.7317V19.3333Z' fill='%23#{$color}'/%3E%3Cpath d='M30 19.3333H28.2439V17.6667H30V19.3333Z' fill='%23#{$color}'/%3E%3Cpath d='M24.7317 12.6667H6V11H24.7317V12.6667Z' fill='%23#{$color}'/%3E%3Cpath d='M30 12.6667H28.2439V11H30V12.6667Z' fill='%23#{$color}'/%3E%3C/svg%3E%0A");
+  }
+  @if $icon == 'layout-grid' {
+    background-image: url("data:image/svg+xml,%3Csvg width='36' height='36' viewBox='0 0 36 36' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M13.8333 28H8V22.1667H13.8333V28Z' fill='%23#{$color}'/%3E%3Cpath d='M21.3333 28H14.6667V22.1667H21.3333V28Z' fill='%23#{$color}'/%3E%3Cpath d='M28 28H22.1667V22.1667H28V28Z' fill='%23#{$color}'/%3E%3Cpath d='M13.8333 21.3333H8V14.6667H13.8333V21.3333Z' fill='%23#{$color}'/%3E%3Cpath d='M21.3333 21.3333H14.6667V14.6667H21.3333V21.3333Z' fill='%23#{$color}'/%3E%3Cpath d='M28 21.3333H22.1667V14.6667H28V21.3333Z' fill='%23#{$color}'/%3E%3Cpath d='M13.8333 13.8333H8V8H13.8333V13.8333Z' fill='%23#{$color}'/%3E%3Cpath d='M21.3333 13.8333H14.6667V8H21.3333V13.8333Z' fill='%23#{$color}'/%3E%3Cpath d='M28 13.8333H22.1667V8H28V13.8333Z' fill='%23#{$color}'/%3E%3C/svg%3E%0A");
+  }
+  @if $icon == 'search' {
+    background-image: url("data:image/svg+xml,%3Csvg width='22' height='22' viewBox='0 0 22 22' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M9.30276 4.40002C10.6031 4.40002 11.8501 4.91657 12.7696 5.83604C13.6891 6.7555 14.2056 8.00256 14.2056 9.30288C14.2056 10.5173 13.7606 11.6336 13.0289 12.4935L13.2326 12.6972H13.8285L17.5999 16.4686L16.4685 17.6L12.697 13.8286V13.2327L12.4934 13.0291C11.6036 13.7882 10.4724 14.2054 9.30276 14.2057C8.00244 14.2057 6.75538 13.6892 5.83592 12.7697C4.91645 11.8503 4.3999 10.6032 4.3999 9.30288C4.3999 8.00256 4.91645 6.7555 5.83592 5.83604C6.75538 4.91657 8.00244 4.40002 9.30276 4.40002ZM9.30276 5.9086C7.41705 5.9086 5.90847 7.41717 5.90847 9.30288C5.90847 11.1886 7.41705 12.6972 9.30276 12.6972C11.1885 12.6972 12.697 11.1886 12.697 9.30288C12.697 7.41717 11.1885 5.9086 9.30276 5.9086Z' fill='%23#{$color}'/%3E%3C/svg%3E%0A");
+  }
 }

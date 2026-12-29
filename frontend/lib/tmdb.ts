@@ -79,6 +79,10 @@ export interface TMDBCredits {
   crew: TMDBCrew[];
 }
 
+export interface SearchResultMovie extends TMDBMovie {
+  posterUrl: string;
+}
+
 export function getImageUrl(path: string, size: string = "w500") {
   return `${TMDB_IMAGE_URL}/${size}${path}`;
 }
@@ -251,4 +255,44 @@ export async function getMovieCredits(movieId: number, language: string = "en-US
   const data: TMDBCredits = await response.json();
 
   return data;
+}
+
+export async function searchMovies(query: string, page: number = 1): Promise<TMDBMovie[]> {
+  const apiKey = process.env.TMDB_API_KEY;
+
+  if (!apiKey) {
+    const message =
+      process.env.NODE_ENV === "development"
+        ? "Missing TMDB API Key. Please apply for your own TMDB API Key and configure it in .env.local. See README.md for setup instructions."
+        : "TMDB API configuration error.";
+
+    throw new Error(message);
+  }
+
+  const params = new URLSearchParams({
+    query,
+    api_key: apiKey,
+    language: "en-US",
+    page: String(page),
+  });
+
+  const res = await fetch(`${TMDB_BASE_URL}/search/movie?${params}`, {
+    cache: "no-store",
+  });
+
+  if (!res.ok) {
+    const error = await res.json();
+
+    console.error("TMDB Search API Error:", {
+      status: res.status,
+      statusText: res.statusText,
+      error,
+    });
+
+    throw new Error("Failed to search movies");
+  }
+
+  const data = await res.json();
+
+  return data.results;
 }

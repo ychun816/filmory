@@ -71,3 +71,39 @@
     }
   }
 }
+
+.layout-btn {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.25rem;
+  background-color: #6B1D15;
+  border: 1px solid #A03C32;
+  position: relative;
+  &::after {
+    content: '';
+    display: block;
+    position: absolute;
+    inset: 1;
+  }
+  &.list {
+    &::after {
+      @include icon($icon: 'layout-list', $color: 'FC5745');
+    }
+  }
+  &.grid {
+    &::after {
+      @include icon($icon: 'layout-grid', $color: 'FC5745');
+    }
+  }
+  &.active {
+    background-image: radial-gradient(#FFC7C1 10%, #FC5745 80%);
+    box-shadow: 0 0 8px #FC5745;
+    border-color: #FF968A;
+    &.list::after {
+      @include icon($icon: 'layout-list', $color: 'ffffff');
+    }
+    &.grid::after {
+      @include icon($icon: 'layout-grid', $color: 'ffffff');
+    }
+  }
+}
